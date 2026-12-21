@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=200&section=header&text=Rakshita%20K%20Biradar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Undergrad%20%7C%20Full-Stack%20%26%20ML%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="./assets/header.svg" alt="Rakshita K Biradar, CS undergrad, full-stack and ML developer" width="100%"/>
 
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rakshita-k-biradar-a218ab324">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-241f5e?style=for-the-badge&logo=linkedin&logoColor=67e8f9"/>
   </a>
   <a href="mailto:su-24110@sitare.org">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-241f5e?style=for-the-badge&logo=gmail&logoColor=67e8f9"/>
   </a>
   <a href="https://www.utmt.org/disha/">
-    <img src="https://img.shields.io/badge/Live%20Work-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Live%20Work-241f5e?style=for-the-badge&logo=googlechrome&logoColor=67e8f9"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Rakshita-0206&style=for-the-badge&color=6C63FF" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Rakshita-0206&style=for-the-badge&color=6C63FF&label=PROFILE%20VIEWS" alt="profile views"/>
 </p>
 
 ---
@@ -204,12 +204,12 @@
 **Open to SDE / Full-Stack / ML opportunities. Let's build something impactful together!**
 
 <a href="mailto:su-24110@sitare.org">
-  <img src="https://img.shields.io/badge/Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Reach%20Out-241f5e?style=for-the-badge&logo=gmail&logoColor=67e8f9"/>
 </a>
 <a href="https://www.linkedin.com/in/rakshita-k-biradar-a218ab324">
-  <img src="https://img.shields.io/badge/Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Connect-241f5e?style=for-the-badge&logo=linkedin&logoColor=67e8f9"/>
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%"/>
+<img src="./assets/footer.svg" alt="Open to SDE, full-stack and ML opportunities" width="100%"/>
 
 </div>
