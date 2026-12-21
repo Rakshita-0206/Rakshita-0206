@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Rakshita K Biradar, CS undergrad, full-stack and ML developer" width="100%"/>
+<img src="./assets/header.svg" alt="Rakshita K Biradar" width="100%"/>
 
 </div>
 
@@ -22,7 +22,7 @@
 ### 👩‍💻 About Me
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Rakshita K Biradar: Full-stack and applied ML developer. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. B.Tech CS at Sitare University, Lucknow. Open to SDE, full-stack and ML roles." width="100%"/>
+  <img src="./assets/about.svg" alt="Rakshita K Biradar: Computer Science student. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. B.Tech CS at Sitare University, Lucknow. Open to SDE internships and placements." width="100%"/>
 </p>
 
 <table align="center">
@@ -201,7 +201,7 @@
 
 <div align="center">
 
-**Open to SDE / Full-Stack / ML opportunities. Let's build something impactful together!**
+**Open to SDE internships and placements. Let's build something impactful together!**
 
 <a href="mailto:su-24110@sitare.org">
   <img src="https://img.shields.io/badge/Reach%20Out-241f5e?style=for-the-badge&logo=gmail&logoColor=67e8f9"/>
@@ -210,6 +210,6 @@
   <img src="https://img.shields.io/badge/Connect-241f5e?style=for-the-badge&logo=linkedin&logoColor=67e8f9"/>
 </a>
 
-<img src="./assets/footer.svg" alt="Open to SDE, full-stack and ML opportunities" width="100%"/>
+<img src="./assets/footer.svg" alt="Open to SDE internships and placements" width="100%"/>
 
 </div>

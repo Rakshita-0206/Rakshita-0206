@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="t">
-  <title id="t">Rakshita K Biradar, CS undergrad, full-stack and ML developer</title>
+  <title id="t">Rakshita K Biradar</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0c29"/>
@@ -31,9 +31,8 @@
     </circle>
     <rect width="900" height="5" fill="url(#accent)"/>
     <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
-      <text x="450" y="98" font-size="52" font-weight="800" fill="#ffffff">Rakshita K Biradar</text>
-      <text x="450" y="140" font-size="21" font-weight="600" letter-spacing="1" fill="url(#sub)">CS Undergrad  ·  Full-Stack &amp; ML Developer</text>
-      <rect x="400" y="162" width="100" height="4" rx="2" fill="url(#accent)"/>
+      <text x="450" y="112" font-size="54" font-weight="800" fill="#ffffff">Rakshita K Biradar</text>
+      <rect x="400" y="136" width="100" height="4" rx="2" fill="url(#accent)"/>
     </g>
   </g>
 </svg>

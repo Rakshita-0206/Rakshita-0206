@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-labelledby="t">
-  <title id="t">Open to SDE, full-stack and ML opportunities</title>
+  <title id="t">Open to SDE internships and placements</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0c29"/>
@@ -19,7 +19,7 @@
     <circle cx="780" cy="0" r="90" fill="#6C63FF" opacity="0.4" filter="url(#blur)"/>
     <rect y="105" width="900" height="5" fill="url(#accent)"/>
     <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
-      <text x="450" y="50" font-size="22" font-weight="700" fill="#ffffff">Open to SDE / Full-Stack / ML opportunities</text>
+      <text x="450" y="50" font-size="22" font-weight="700" fill="#ffffff">Open to SDE internships and placements</text>
       <text x="450" y="78" font-size="15" fill="#b4b4dc">Let's build something impactful together.</text>
     </g>
   </g>
