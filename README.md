@@ -160,10 +160,11 @@ class Rakshita:
       <a href="https://github.com/Rakshita-0206/myers-diff-algorithm"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔗 LinkedIn Network Graph Analysis</h3>
-      <p>Graph-theory analysis of a 152-student LinkedIn network: degrees, BFS/DFS, spanning trees, walks and paths, with a full report.</p>
-      <p><b>Stack:</b> Python · Graph Theory · Jupyter</p>
-      <a href="https://github.com/Rakshita-0206/MFC_CODE"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+      <h3>🚥 Smart Junction: Karnataka Hackathon</h3>
+      <p>Interactive control-room prototype: <b>violation detection with officer review</b>, no-plate and chassis checks, an <b>adaptive signal controller vs fixed timer</b> simulation with ambulance green corridors, and a <b>women-safety SOS</b>. Works in English and Hindi, no install needed.</p>
+      <p><b>Stack:</b> JavaScript · HTML Canvas · CSS · GitHub Pages</p>
+      <a href="https://rakshita-0206.github.io/Karnataka_Hackthon/"><img src="https://img.shields.io/badge/Live%20Demo-6C63FF?style=flat-square&logo=githubpages&logoColor=white"/></a>
+      <a href="https://github.com/Rakshita-0206/Karnataka_Hackthon"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
   </tr>
 </table>
@@ -176,6 +177,7 @@ class Rakshita:
 |---|---|---|
 | [VIRAASAT Shopping App](https://github.com/Rakshita-0206/Shopping_App) | E-commerce store with cart, wishlist, coupons and checkout | Next.js · TypeScript · Tailwind · Zustand |
 | [KCET & COMEDK Cutoff Datasets](https://github.com/Rakshita-0206/Dataset_Of_Different_Colleges) | 19k+ cutoff rows parsed from official PDFs | Python · pdfplumber · Pandas |
+| [LinkedIn Network Graph Analysis](https://github.com/Rakshita-0206/MFC_CODE) | Graph-theory analysis of a 152-student LinkedIn network (BFS/DFS, spanning trees, paths) | Python · Jupyter |
 | [StackOverflow Trend Analyzer](https://github.com/Rakshita-0206/Stack-Overflow-Analysis) | 10-year programming-language popularity visualiser | JavaScript · Chart.js |
 | [Web Scraper CLI](https://github.com/Rakshita-0206/web-scraper-cli) | Extracts title, body text and outlinks from any URL | Python · BeautifulSoup |
 
