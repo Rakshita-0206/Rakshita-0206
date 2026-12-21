@@ -128,7 +128,6 @@ class Rakshita:
       <h3>🚦 Smart Traffic Management & Women Safety</h3>
       <p>Detects <b>signal jumps and wrong-side driving</b> with YOLOv8, reads number plates with EasyOCR, and issues notices after human approval. <b>Pre-Finalist, Hackofestia 6.0</b> (IIIT Lucknow × UP Govt).</p>
       <p><b>Stack:</b> Python · YOLOv8 · EasyOCR · Flask · SQLite</p>
-      <a href="https://drive.google.com/file/d/1GaEdtEzO_qE81oPrjO9-C9Vlkk_zl1CV/view"><img src="https://img.shields.io/badge/Demo%20Video-6C63FF?style=flat-square&logo=googledrive&logoColor=white"/></a>
       <a href="https://github.com/Rakshita-0206/Traffic-management-and-women-safety"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
