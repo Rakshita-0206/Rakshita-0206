@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="t d">
+  <title id="t">Work experience</title>
+  <desc id="d">Website Developer Intern at Agniit Company, Lucknow, July to October 2026: worked on live projects under experienced mentors during a 3-month internship. Freelance Developer, Disha JEE College Recommender, 2026, paid INR 10,000: processed 12,000+ JoSAA cutoff records into Safe, Target and Reach college picks using sigmoid-based admission probability, built with a teammate using FastAPI, Python, Pandas and JavaScript. Freelance Developer, BodyQuest medical education game, 2026, paid INR 8,000: built a 4-level NCERT biology game with an interactive body map for the UTMT Learning Portal under Prof. Kushal Shah, using FastAPI, Python, HTML, CSS and JavaScript.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.55" stop-color="#241f5e"/>
+      <stop offset="1" stop-color="#1b1b3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6C63FF"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6C63FF"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <clipPath id="card"><rect width="900" height="600" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="600" fill="url(#bg)"/>
+    <rect width="900" height="600" fill="url(#dots)"/>
+    <circle cx="800" cy="30" r="130" fill="#6C63FF" opacity="0.35" filter="url(#blur)">
+      <animate attributeName="opacity" values="0.28;0.45;0.28" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="80" cy="590" r="120" fill="#22d3ee" opacity="0.18" filter="url(#blur)">
+      <animate attributeName="opacity" values="0.13;0.28;0.13" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="0" y="0" width="900" height="5" fill="url(#accent)"/>
+
+    <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <!-- Heading -->
+      <rect x="48" y="40" width="28" height="4" rx="2" fill="url(#accent)"/>
+      <text x="48" y="68" font-size="13" font-weight="700" letter-spacing="3.5" fill="#a5a0ff">EXPERIENCE</text>
+      <text x="48" y="112" font-size="34" font-weight="800" fill="#ffffff">Where I have built and shipped</text>
+
+      <!-- Timeline line -->
+      <rect x="62" y="172" width="4" height="274" rx="2" fill="url(#accentV)" opacity="0.8"/>
+
+      <!-- ENTRY 1: Intern -->
+      <circle cx="64" cy="172" r="13" fill="#6C63FF" opacity="0.25"/>
+      <circle cx="64" cy="172" r="7" fill="#ffffff"/>
+      <text x="96" y="178" font-size="21" font-weight="700" fill="#ffffff">Website Developer Intern</text>
+      <rect x="696" y="156" width="160" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="776" y="176" font-size="13" font-weight="600" fill="#e6e6ff" text-anchor="middle">Jul 2026 – Oct 2026</text>
+      <text x="96" y="204" font-size="15" font-weight="600" fill="#67e8f9">Agniit Company, Lucknow</text>
+      <text x="96" y="232" font-size="14.5" fill="#cfcff0">Worked on live projects under experienced mentors during a 3-month internship.</text>
+
+      <!-- ENTRY 2: Disha -->
+      <circle cx="64" cy="282" r="13" fill="#6C63FF" opacity="0.25"/>
+      <circle cx="64" cy="282" r="7" fill="#ffffff"/>
+      <text x="96" y="288" font-size="21" font-weight="700" fill="#ffffff">Freelance Developer</text>
+      <rect x="696" y="266" width="160" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="776" y="286" font-size="13" font-weight="600" fill="#e6e6ff" text-anchor="middle">2026</text>
+      <text x="96" y="314" font-size="15" font-weight="600" fill="#67e8f9">Disha: JEE College Recommender</text>
+      <g font-size="14.5" fill="#cfcff0">
+        <text x="96" y="342">Processed <tspan font-weight="700" fill="#ffffff">12,000+ JoSAA cutoff records</tspan> into Safe / Target / Reach college</text>
+        <text x="96" y="364">picks using <tspan font-weight="700" fill="#ffffff">sigmoid-based admission probability</tspan>. Built with a teammate.</text>
+      </g>
+      <g font-size="12.5" font-weight="500" fill="#e6e6ff" text-anchor="middle">
+        <rect x="96" y="380" width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="134" y="397">FastAPI</text>
+        <rect x="180" y="380" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="214" y="397">Python</text>
+        <rect x="256" y="380" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="290" y="397">Pandas</text>
+        <rect x="332" y="380" width="94" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="379" y="397">JavaScript</text>
+        <rect x="442" y="380" width="120" height="26" rx="13" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/><text x="502" y="397" fill="#d9ffe6" font-weight="600">₹10,000 paid</text>
+      </g>
+
+      <!-- ENTRY 3: BodyQuest -->
+      <circle cx="64" cy="446" r="13" fill="#6C63FF" opacity="0.25"/>
+      <circle cx="64" cy="446" r="7" fill="#ffffff"/>
+      <text x="96" y="452" font-size="21" font-weight="700" fill="#ffffff">Freelance Developer</text>
+      <rect x="696" y="430" width="160" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="776" y="450" font-size="13" font-weight="600" fill="#e6e6ff" text-anchor="middle">2026</text>
+      <text x="96" y="478" font-size="15" font-weight="600" fill="#67e8f9">BodyQuest: Medical Education Game</text>
+      <g font-size="14.5" fill="#cfcff0">
+        <text x="96" y="506">Built a <tspan font-weight="700" fill="#ffffff">4-level NCERT biology game</tspan> with an interactive body map for the</text>
+        <text x="96" y="528">UTMT Learning Portal under Prof. Kushal Shah (IIT).</text>
+      </g>
+      <g font-size="12.5" font-weight="500" fill="#e6e6ff" text-anchor="middle">
+        <rect x="96" y="544" width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="134" y="561">FastAPI</text>
+        <rect x="180" y="544" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="214" y="561">Python</text>
+        <rect x="256" y="544" width="130" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/><text x="321" y="561">HTML / CSS / JS</text>
+        <rect x="402" y="544" width="112" height="26" rx="13" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/><text x="458" y="561" fill="#d9ffe6" font-weight="600">₹8,000 paid</text>
+      </g>
+    </g>
+  </g>
+</svg>
