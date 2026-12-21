@@ -22,7 +22,7 @@
 ### 👩‍💻 About Me
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Rakshita K Biradar: Full-stack and applied ML developer. 2 paid freelance projects, 12,000+ JoSAA records processed, Hackofestia 6.0 pre-finalist, CGPA 7.53. B.Tech CS at Sitare University, Lucknow. Open to SDE, full-stack and ML roles." width="100%"/>
+  <img src="./assets/about.svg" alt="Rakshita K Biradar: Full-stack and applied ML developer. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. B.Tech CS at Sitare University, Lucknow. Open to SDE, full-stack and ML roles." width="100%"/>
 </p>
 
 <table align="center">
