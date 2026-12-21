@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="./assets/header.svg?v=2" alt="Rakshita K Biradar" width="100%"/>
-
-</div>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/rakshita-k-biradar-a218ab324">
     <img src="https://img.shields.io/badge/LinkedIn-241f5e?style=for-the-badge&logo=linkedin&logoColor=67e8f9"/>
