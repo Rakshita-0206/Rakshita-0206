@@ -14,7 +14,7 @@
   <a href="https://www.utmt.org/disha/">
     <img src="https://img.shields.io/badge/Live%20Work-241f5e?style=for-the-badge&logo=googlechrome&logoColor=67e8f9"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Rakshita-0206&style=for-the-badge&color=6C63FF&label=PROFILE%20VIEWS" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Rakshita-0206&style=for-the-badge&color=6C63FF&labelColor=241f5e&label=PROFILE%20VIEWS" alt="profile views"/>
 </p>
 
 ---
