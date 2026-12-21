@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="t d">
+  <title id="t">About Rakshita K Biradar</title>
+  <desc id="d">Computer Science student. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. Co-founder of StayPookie, a hostel-management startup. Interests: full-stack development, applied ML, computer vision, data engineering. Building a scripting-language interpreter in Java. B.Tech CS at Sitare University, Lucknow. Open to SDE internships and placements.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.55" stop-color="#241f5e"/>
+      <stop offset="1" stop-color="#1b1b3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6C63FF"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6C63FF"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="roleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5a0ff"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <clipPath id="card"><rect width="900" height="600" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="600" fill="url(#bg)"/>
+    <rect width="900" height="600" fill="url(#dots)"/>
+    <circle cx="790" cy="40" r="130" fill="#6C63FF" opacity="0.38" filter="url(#blur)">
+      <animate attributeName="opacity" values="0.3;0.48;0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="580" r="120" fill="#22d3ee" opacity="0.2" filter="url(#blur)">
+      <animate attributeName="opacity" values="0.15;0.3;0.15" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="0" y="0" width="900" height="5" fill="url(#accent)"/>
+
+    <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <!-- Heading -->
+      <rect x="48" y="40" width="28" height="4" rx="2" fill="url(#accent)"/>
+      <text x="48" y="68" font-size="13" font-weight="700" letter-spacing="3.5" fill="#a5a0ff">ABOUT ME</text>
+      <text x="48" y="118" font-size="46" font-weight="800" fill="#ffffff">Rakshita K Biradar</text>
+      <text x="48" y="155" font-size="22" font-weight="600" fill="url(#roleGrad)">Computer Science Student</text>
+
+      <!-- Intro -->
+      <g font-size="16" fill="#cfcff0">
+        <text x="48" y="198">I build products that ship: a JoSAA college recommender live on the</text>
+        <text x="48" y="222">UTMT Learning Portal, and a YOLOv8 traffic-violation detector that</text>
+        <text x="48" y="246">reached the Hackofestia 6.0 pre-finals.</text>
+      </g>
+
+      <!-- Stat tiles -->
+      <g>
+        <rect x="48" y="278" width="190" height="92" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+        <rect x="254" y="278" width="190" height="92" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+        <rect x="460" y="278" width="190" height="92" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+        <rect x="666" y="278" width="190" height="92" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+        <g fill="url(#accent)">
+          <rect x="64" y="278" width="40" height="3" rx="1.5"/>
+          <rect x="270" y="278" width="40" height="3" rx="1.5"/>
+          <rect x="476" y="278" width="40" height="3" rx="1.5"/>
+          <rect x="682" y="278" width="40" height="3" rx="1.5"/>
+        </g>
+
+        <g text-anchor="middle" fill="#ffffff" font-weight="800" font-size="30">
+          <text x="143" y="328">2</text>
+          <text x="349" y="326" font-size="24">Co-founder</text>
+          <text x="555" y="326" font-size="24">Pre-Finalist</text>
+          <text x="761" y="328">7.53</text>
+        </g>
+        <g text-anchor="middle" fill="#b4b4dc" font-size="12.5" font-weight="500">
+          <text x="143" y="352">paid freelance projects</text>
+          <text x="349" y="352">StayPookie</text>
+          <text x="555" y="352">Hackofestia 6.0</text>
+          <text x="761" y="352">CGPA, B.Tech CS</text>
+        </g>
+      </g>
+
+      <!-- Details panel -->
+      <g>
+        <rect x="48" y="390" width="808" height="130" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+        <rect x="48" y="406" width="4" height="98" rx="2" fill="url(#accentV)"/>
+
+        <g font-size="11.5" font-weight="700" letter-spacing="2" fill="#a5a0ff">
+          <text x="76" y="432">CO-FOUNDER</text>
+          <text x="76" y="468">INTERESTS</text>
+          <text x="76" y="504">BUILDING NOW</text>
+        </g>
+        <g font-size="14.5" fill="#d4d4f4">
+          <text x="226" y="432"><tspan font-weight="700" fill="#ffffff">StayPookie</tspan>, hostel-management startup (React · Node.js · Prisma · PostgreSQL)</text>
+          <text x="226" y="468">Full-Stack Development · Applied ML · Computer Vision · Data Engineering</text>
+          <text x="226" y="504">A scripting-language interpreter in Java · System design · DSA</text>
+        </g>
+        <g stroke="#ffffff" stroke-opacity="0.09">
+          <line x1="76" y1="443" x2="832" y2="443"/>
+          <line x1="76" y1="479" x2="832" y2="479"/>
+        </g>
+      </g>
+
+      <!-- Chips -->
+      <g font-size="13.5" fill="#e6e6ff" font-weight="500">
+        <rect x="48" y="542" width="300" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="68" y="566">B.Tech CS · Sitare University · 2027</text>
+
+        <rect x="362" y="542" width="150" height="38" rx="19" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="382" y="566">Lucknow, India</text>
+
+        <rect x="526" y="542" width="330" height="38" rx="19" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/>
+        <circle cx="550" cy="561" r="5" fill="#22c55e">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="566" y="566" fill="#d9ffe6" font-weight="600">Open to SDE internships and placements</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -13,17 +13,9 @@
 
 ---
 
-### 👩‍💻 About Me
-
 <p align="center">
-  <img src="./assets/about.svg?v=2" alt="Rakshita K Biradar: Computer Science student. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. B.Tech CS at Sitare University, Lucknow. Open to SDE internships and placements." width="100%"/>
+  <img src="./assets/about-card.svg" alt="About Rakshita K Biradar: Computer Science student at Sitare University, Lucknow. 2 paid freelance projects, co-founder of StayPookie, Hackofestia 6.0 pre-finalist, CGPA 7.53. Interests: full-stack development, applied ML, computer vision, data engineering. Building a scripting-language interpreter in Java. Open to SDE internships and placements." width="100%"/>
 </p>
-
-<table align="center">
-  <tr><td nowrap><b>🏗️&nbsp;Co-founder</b></td><td><b>StayPookie</b>, a hostel-management startup (React · Node.js · Prisma · PostgreSQL · Razorpay)</td></tr>
-  <tr><td nowrap><b>🎯&nbsp;Interests</b></td><td>Full-Stack Development · Applied ML · Computer Vision · Data Engineering</td></tr>
-  <tr><td nowrap><b>🔨&nbsp;Building&nbsp;now</b></td><td>A scripting-language interpreter in Java · System design · DSA</td></tr>
-</table>
 
 ---
 
