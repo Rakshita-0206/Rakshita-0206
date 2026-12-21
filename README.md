@@ -24,10 +24,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.utmt.org/disha/"><img src="https://img.shields.io/badge/Disha-Live%20Site-241f5e?style=for-the-badge&logoColor=67e8f9&logo=googlechrome"/></a>
-  <a href="https://github.com/Rakshita-0206/jee-college-finder-utmt-"><img src="https://img.shields.io/badge/Disha-Code-241f5e?style=for-the-badge&logoColor=67e8f9&logo=github"/></a>
-  <a href="https://www.utmt.org/body-quest/"><img src="https://img.shields.io/badge/BodyQuest-Live%20Site-241f5e?style=for-the-badge&logoColor=67e8f9&logo=googlechrome"/></a>
-  <a href="https://github.com/Rakshita-0206/Body-Quest"><img src="https://img.shields.io/badge/BodyQuest-Code-241f5e?style=for-the-badge&logoColor=67e8f9&logo=github"/></a>
+  <a href="https://www.utmt.org/disha/"><img src="https://img.shields.io/badge/Disha-Live%20Site-6C63FF?style=flat&labelColor=241f5e&logoColor=67e8f9&logo=googlechrome"/></a>
+  <a href="https://github.com/Rakshita-0206/jee-college-finder-utmt-"><img src="https://img.shields.io/badge/Disha-Code-6C63FF?style=flat&labelColor=241f5e&logoColor=67e8f9&logo=github"/></a>
+  <a href="https://www.utmt.org/body-quest/"><img src="https://img.shields.io/badge/BodyQuest-Live%20Site-6C63FF?style=flat&labelColor=241f5e&logoColor=67e8f9&logo=googlechrome"/></a>
+  <a href="https://github.com/Rakshita-0206/Body-Quest"><img src="https://img.shields.io/badge/BodyQuest-Code-6C63FF?style=flat&labelColor=241f5e&logoColor=67e8f9&logo=github"/></a>
 </p>
 
 ---
