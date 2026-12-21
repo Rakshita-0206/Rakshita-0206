@@ -22,29 +22,29 @@
 ### 👩‍💻 About Me
 
 <p align="center">
-  <i>Computer Science undergrad who ships real products, from a JoSAA college recommender live on the UTMT Learning Portal<br/>to a YOLOv8 traffic-violation detector that reached the Hackofestia 6.0 pre-finals.</i>
+  <i>Computer Science undergrad who ships real products, from a JoSAA college recommender live on the UTMT Learning Portal, to a YOLOv8 traffic-violation detector that reached the Hackofestia 6.0 pre-finals.</i>
 </p>
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h2>2</h2><sub><b>Paid freelance<br/>projects shipped</b></sub></td>
-    <td align="center" width="25%"><h2>12,000+</h2><sub><b>JoSAA cutoff records<br/>turned into picks</b></sub></td>
-    <td align="center" width="25%"><h2>Pre-Finalist</h2><sub><b>Hackofestia 6.0<br/>IIIT Lucknow × UP Govt</b></sub></td>
-    <td align="center" width="25%"><h2>7.53</h2><sub><b>CGPA<br/>B.Tech CS</b></sub></td>
+    <td align="center" width="25%"><h3>2</h3><sub><b>Paid freelance<br/>projects shipped</b></sub></td>
+    <td align="center" width="25%"><h3>12,000+</h3><sub><b>JoSAA records<br/>turned into picks</b></sub></td>
+    <td align="center" width="25%"><h3>Pre-Finalist</h3><sub><b>Hackofestia 6.0<br/>IIIT Lucknow × UP Govt</b></sub></td>
+    <td align="center" width="25%"><h3>7.53</h3><sub><b>CGPA<br/>B.Tech CS</b></sub></td>
   </tr>
 </table>
 
 <br/>
 
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech Computer Science · **Sitare University with SRMU**, Lucknow · Aug 2024 – May 2027 |
-| 💼 **Experience** | Website Developer Intern at **Agniit** · 2 paid freelance projects (**Disha**, **BodyQuest**) |
-| 🏗️ **Co-founder** | **StayPookie**, a hostel-management startup (React · Node.js · Prisma · PostgreSQL · Razorpay) |
-| 🎯 **Interests** | Full-Stack Development · Applied ML · Computer Vision · Data Engineering |
-| 🔨 **Building now** | A scripting-language interpreter in Java · System design · DSA |
-| 📍 **Based in** | Lucknow, India |
-| 📬 **Looking for** | **SDE / Full-Stack / ML internships and placements** |
+<table>
+  <tr><td nowrap><b>🎓&nbsp;Education</b></td><td>B.Tech Computer Science · <b>Sitare University with SRMU</b>, Lucknow · Aug 2024 – May 2027</td></tr>
+  <tr><td nowrap><b>💼&nbsp;Experience</b></td><td>Website Developer Intern at <b>Agniit</b> · 2 paid freelance projects (<b>Disha</b>, <b>BodyQuest</b>)</td></tr>
+  <tr><td nowrap><b>🏗️&nbsp;Co-founder</b></td><td><b>StayPookie</b>, a hostel-management startup (React · Node.js · Prisma · PostgreSQL · Razorpay)</td></tr>
+  <tr><td nowrap><b>🎯&nbsp;Interests</b></td><td>Full-Stack Development · Applied ML · Computer Vision · Data Engineering</td></tr>
+  <tr><td nowrap><b>🔨&nbsp;Building&nbsp;now</b></td><td>A scripting-language interpreter in Java · System design · DSA</td></tr>
+  <tr><td nowrap><b>📍&nbsp;Based&nbsp;in</b></td><td>Lucknow, India</td></tr>
+  <tr><td nowrap><b>📬&nbsp;Looking&nbsp;for</b></td><td><b>SDE / Full-Stack / ML internships and placements</b></td></tr>
+</table>
 
 ---
 
